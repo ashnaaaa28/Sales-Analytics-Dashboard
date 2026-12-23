@@ -2,7 +2,8 @@
 
 An interactive dashboard that explores sales and profit for a retail store, using the Sample Superstore dataset (2015-2018).
 
-[View Live Dashboard](https://retail-profit-analysis.streamlit.app/)
+## Live Demo
+https://retail-profit-analysis.streamlit.app/
 
 ## Features
 - Revenue, profit, orders and profit margin at a glance
